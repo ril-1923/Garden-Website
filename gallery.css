@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ff6b9d 0%, #ffa6c1 25%, #ffc8dd 50%, #ffafcc 75%, #ff8fb1 100%);
+    min-height: 100vh;
+}
+
+.navbar {
+    background: rgba(255, 107, 157, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-link {
+    margin: 0 10px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #fff !important;
+    transform: translateY(-2px);
+}
+
+.gallery-hero {
+    padding: 80px 0 40px;
+    text-align: center;
+    background: linear-gradient(180deg, rgba(255, 175, 204, 0.5) 0%, transparent 100%);
+}
+
+.gallery-hero h1 {
+    color: #fff;
+    text-shadow: 2px 2px 8px rgba(255, 107, 157, 0.5);
+    margin-bottom: 20px;
+}
+
+.gallery-hero .lead {
+    color: #fff;
+    font-size: 1.5rem;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.animate-bloom {
+    animation: bloom 1.5s ease-out;
+}
+
+@keyframes bloom {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.filters {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.btn-filter {
+    background: rgba(255, 255, 255, 0.9);
+    color: #ff6b9d;
+    border: 2px solid #ff6b9d;
+    padding: 10px 25px;
+    margin: 5px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-filter:hover,
+.btn-filter.active {
+    background: #ff6b9d;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 107, 157, 0.4);
+}
+
+.gallery-grid {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.gallery-item {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: all 0.5s ease;
+}
+
+.gallery-item.show {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.gallery-item.hide {
+    display: none;
+}
+
+.gallery-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(255, 107, 157, 0.2);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    height: 100%;
+}
+
+.gallery-card:hover {
+    transform: translateY(-15px) rotate(2deg);
+    box-shadow: 0 15px 40px rgba(255, 107, 157, 0.4);
+}
+
+.gallery-image-placeholder {
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.placeholder-icon {
+    font-size: 6rem;
+    transition: all 0.4s ease;
+}
+
+.gallery-card:hover .placeholder-icon {
+    transform: scale(1.2) rotate(10deg);
+}
+
+.rose {
+    background: linear-gradient(135deg, #ff6b9d 0%, #ff8fb1 100%);
+}
+
+.tulip {
+    background: linear-gradient(135deg, #ff85a1 0%, #ffa6c1 100%);
+}
+
+.sunflower {
+    background: linear-gradient(135deg, #ffbe0b 0%, #ffd60a 100%);
+}
+
+.tree {
+    background: linear-gradient(135deg, #2d6a4f 0%, #40916c 100%);
+}
+
+.maple {
+    background: linear-gradient(135deg, #d62828 0%, #f77f00 100%);
+}
+
+.herb {
+    background: linear-gradient(135deg, #588157 0%, #a3b18a 100%);
+}
+
+.cherry {
+    background: linear-gradient(135deg, #ffc8dd 0%, #ffafcc 100%);
+}
+
+.lavender {
+    background: linear-gradient(135deg, #9d4edd 0%, #c77dff 100%);
+}
+
+.hibiscus {
+    background: linear-gradient(135deg, #e63946 0%, #f07167 100%);
+}
+
+.gallery-info {
+    padding: 20px;
+    background: white;
+}
+
+.gallery-info h4 {
+    color: #ff6b9d;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.gallery-info p {
+    color: #666;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.footer {
+    background: rgba(255, 107, 157, 0.95);
+    color: white;
+    margin-top: 50px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .gallery-hero h1 {
+        font-size: 2rem;
+    }
+
+    .gallery-hero .lead {
+        font-size: 1.2rem;
+    }
+
+    .btn-filter {
+        padding: 8px 20px;
+        font-size: 0.9rem;
+    }
+
+    .gallery-image-placeholder {
+        height: 200px;
+    }
+
+    .placeholder-icon {
+        font-size: 4rem;
+    }
+}
